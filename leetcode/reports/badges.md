@@ -1,7 +1,8 @@
-# LeetCode Badges — 2026-12-06
+# LeetCode Badges — 2026-12-07
 
-Total badges earned: **1**
+Total badges earned: **2**
 
 | Badge | Earned On |
 |-------|-----------|
 | 50 Days Badge 2026 | 2026-06-11 |
+| Introduction to Pandas | 2026-12-07 |

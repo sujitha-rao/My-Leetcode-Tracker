@@ -1,14 +1,14 @@
-# Recent Accepted Submissions — 2026-12-06
+# Recent Accepted Submissions — 2026-12-07
 
 | # | Problem | Date |
 |---|---------|------|
-| 1 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 2026-12-05 |
-| 2 | [Sum of Scores of Built Strings](https://leetcode.com/problems/sum-of-scores-of-built-strings/) | 2026-12-05 |
-| 3 | [Longest Happy Prefix](https://leetcode.com/problems/longest-happy-prefix/) | 2026-12-05 |
-| 4 | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | 2026-08-06 |
-| 5 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | 2026-07-24 |
-| 6 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | 2026-07-23 |
-| 7 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 2026-07-22 |
-| 8 | [Magical String](https://leetcode.com/problems/magical-string/) | 2026-07-22 |
-| 9 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | 2026-07-21 |
-| 10 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 2026-07-20 |
+| 1 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | 2026-12-07 |
+| 2 | [Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | 2026-12-07 |
+| 3 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | 2026-12-07 |
+| 4 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 2026-12-07 |
+| 5 | [Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | 2026-12-07 |
+| 6 | [Shuffle String](https://leetcode.com/problems/shuffle-string/) | 2026-12-07 |
+| 7 | [Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | 2026-12-07 |
+| 8 | [Method Chaining](https://leetcode.com/problems/method-chaining/) | 2026-12-07 |
+| 9 | [Reshape Data: Melt](https://leetcode.com/problems/reshape-data-melt/) | 2026-12-07 |
+| 10 | [Reshape Data: Pivot](https://leetcode.com/problems/reshape-data-pivot/) | 2026-12-07 |
