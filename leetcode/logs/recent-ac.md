@@ -1,4 +1,4 @@
-# Recent Accepted Submissions — 2026-12-25
+# Recent Accepted Submissions — 2026-12-26
 
 | # | Problem | Date |
 |---|---------|------|
