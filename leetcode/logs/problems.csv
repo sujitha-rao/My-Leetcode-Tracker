@@ -1,0 +1,75 @@
+date,title,slug,difficulty,topics
+2026-12-28,User Activity for the Past 30 Days I,user-activity-for-the-past-30-days-i,Easy,Database
+2026-12-28,Tree Node,tree-node,Medium,Database
+2026-12-28,Students and Examinations,students-and-examinations,Easy,Database
+2026-12-28,Movie Rating,movie-rating,Medium,Database
+2026-12-28,Customers Who Bought All Products,customers-who-bought-all-products,Medium,Database
+2026-12-28,Classes With at Least 5 Students,classes-with-at-least-5-students,Easy,Database
+2026-12-27,Process Restricted Friend Requests,process-restricted-friend-requests,Hard,Union-Find; Graph Theory
+2026-12-27,Minimum Number of Vertices to Reach All Nodes,minimum-number-of-vertices-to-reach-all-nodes,Medium,Graph Theory; Directed Acyclic Graph
+2026-12-27,Longest Consecutive Sequence,longest-consecutive-sequence,Medium,Array; Hash Table; Union-Find
+2026-12-27,Largest Component Size by Common Factor,largest-component-size-by-common-factor,Hard,Array; Hash Table; Math; Union-Find; Number Theory; Prime Factorization
+2026-12-13,Monthly Transactions I,monthly-transactions-i,Medium,Database
+2026-12-13,Customer Placing the Largest Number of Orders,customer-placing-the-largest-number-of-orders,Easy,Database
+2026-12-10,The k-th Lexicographical String of All Happy Strings of Length n,the-k-th-lexicographical-string-of-all-happy-strings-of-length-n,Medium,String; Backtracking
+2026-12-10,Restore IP Addresses,restore-ip-addresses,Medium,String; Backtracking
+2026-12-10,Combinations,combinations,Medium,Backtracking
+2026-12-07,Valid Anagram,valid-anagram,Easy,Hash Table; String; Sorting
+2026-12-07,Shuffle String,shuffle-string,Easy,Array; String
+2026-12-07,Reshape Data: Pivot,reshape-data-pivot,Easy,
+2026-12-07,Reshape Data: Melt,reshape-data-melt,Easy,
+2026-12-07,Not Boring Movies,not-boring-movies,Easy,Database
+2026-12-07,Minimum Time Visiting All Points,minimum-time-visiting-all-points,Easy,Array; Math; Geometry
+2026-12-07,Method Chaining,method-chaining,Easy,
+2026-12-07,Find Customer Referee,find-customer-referee,Easy,Database
+2026-12-07,Employees Earning More Than Their Managers,employees-earning-more-than-their-managers,Easy,Database
+2026-12-07,Average Time of Process per Machine,average-time-of-process-per-machine,Easy,Database
+2026-12-05,Sum of Scores of Built Strings,sum-of-scores-of-built-strings,Hard,String; Binary Search; Rolling Hash; Suffix Array; String Matching; Hash Function; Z Algorithm; Knuth–Morris–Pratt Algorithm
+2026-12-05,Merge Two Sorted Lists,merge-two-sorted-lists,Easy,Linked List; Recursion
+2026-12-05,Longest Happy Prefix,longest-happy-prefix,Hard,String; Rolling Hash; String Matching; Hash Function; Z Algorithm; Knuth–Morris–Pratt Algorithm
+2026-08-06,Shortest Palindrome,shortest-palindrome,Hard,String; Rolling Hash; String Matching; Hash Function; Manacher; Z Algorithm; Knuth–Morris–Pratt Algorithm
+2026-07-24,Longest Repeating Character Replacement,longest-repeating-character-replacement,Medium,Hash Table; String; Sliding Window
+2026-07-23,Number of Substrings Containing All Three Characters,number-of-substrings-containing-all-three-characters,Medium,Hash Table; String; Sliding Window
+2026-07-22,Magical String,magical-string,Medium,Two Pointers; String
+2026-07-22,Contains Duplicate II,contains-duplicate-ii,Easy,Array; Hash Table; Sliding Window
+2026-07-21,3Sum Closest,3sum-closest,Medium,Array; Two Pointers; Sorting
+2026-07-20,Linked List Cycle,linked-list-cycle,Easy,Hash Table; Linked List; Two Pointers; Floyd's Cycle Finding Algorithm
+2026-07-15,Reverse Pairs,reverse-pairs,Hard,Array; Binary Search; Divide and Conquer; Binary Indexed Tree; Segment Tree; Merge Sort; Ordered Set; Treap
+2026-07-15,Construct Binary Tree from Inorder and Postorder Traversal,construct-binary-tree-from-inorder-and-postorder-traversal,Medium,Array; Hash Table; Divide and Conquer; Tree; Binary Tree
+2026-07-14,Search in Rotated Sorted Array,search-in-rotated-sorted-array,Medium,Array; Binary Search
+2026-07-14,Beautiful Array,beautiful-array,Medium,Array; Math; Divide and Conquer
+2026-07-09,Sum of Square Numbers,sum-of-square-numbers,Medium,Math; Two Pointers; Binary Search
+2026-07-09,Peak Index in a Mountain Array,peak-index-in-a-mountain-array,Medium,Array; Binary Search; Ternary Search
+2026-07-09,Binary Search,binary-search,Easy,Array; Binary Search
+2026-07-08,Sort an Array,sort-an-array,Medium,Array; Divide and Conquer; Sorting; Heap (Priority Queue); Merge Sort; Bucket Sort; Radix Sort; Counting Sort
+2026-07-08,Insertion Sort List,insertion-sort-list,Medium,Linked List; Sorting
+2026-07-07,Merge Intervals,merge-intervals,Medium,Array; Sorting; Quicksort
+2026-07-07,Kth Largest Element in an Array,kth-largest-element-in-an-array,Medium,Array; Divide and Conquer; Sorting; Heap (Priority Queue); Quickselect
+2026-07-06,Reduction Operations to Make the Array Elements Equal,reduction-operations-to-make-the-array-elements-equal,Medium,Array; Sorting
+2026-07-06,Minimum Absolute Difference,minimum-absolute-difference,Easy,Array; Sorting
+2026-07-02,Ways to Make a Fair Array,ways-to-make-a-fair-array,Medium,Array; Prefix Sum
+2026-07-02,Make Sum Divisible by P,make-sum-divisible-by-p,Medium,Array; Hash Table; Prefix Sum
+2026-06-25,First Missing Positive,first-missing-positive,Hard,Array; Hash Table
+2026-06-25,Find the Highest Altitude,find-the-highest-altitude,Easy,Array; Prefix Sum
+2026-06-24,Two Sum,two-sum,Easy,Array; Hash Table
+2026-06-24,Copy List with Random Pointer,copy-list-with-random-pointer,Medium,Hash Table; Linked List
+2026-06-23,Reverse Linked List,reverse-linked-list,Easy,Linked List; Recursion
+2026-06-23,Remove Duplicates from Sorted List,remove-duplicates-from-sorted-list,Easy,Linked List
+2026-06-23,Odd Even Linked List,odd-even-linked-list,Medium,Linked List
+2026-06-11,Rotate String,rotate-string,Easy,String; String Matching
+2026-06-11,Repeated Substring Pattern,repeated-substring-pattern,Easy,String; String Matching; Z Algorithm; Knuth–Morris–Pratt Algorithm
+2026-06-11,Repeated String Match,repeated-string-match,Medium,String; String Matching; Z Algorithm; Knuth–Morris–Pratt Algorithm; Boyer–Moore String-Search Algorithm
+2026-06-11,Masking Personal Information,masking-personal-information,Medium,String
+2026-05-13,License Key Formatting,license-key-formatting,Easy,String
+2026-05-12,Detect Capital,detect-capital,Easy,String
+2026-05-11,Find K Pairs with Smallest Sums,find-k-pairs-with-smallest-sums,Medium,Array; Heap (Priority Queue)
+2026-05-11,Construct Target Array With Multiple Sums,construct-target-array-with-multiple-sums,Hard,Array; Heap (Priority Queue)
+2026-04-27,Last Stone Weight,last-stone-weight,Easy,Array; Heap (Priority Queue)
+2026-04-25,Implement Queue using Stacks,implement-queue-using-stacks,Easy,Stack; Design; Queue
+2026-04-24,Time Needed to Buy Tickets,time-needed-to-buy-tickets,Easy,Array; Queue; Simulation
+2026-04-23,Number of Students Unable to Eat Lunch,number-of-students-unable-to-eat-lunch,Easy,Array; Stack; Queue; Simulation
+2026-04-22,Invalid Tweets,invalid-tweets,Easy,Database
+2026-04-19,Valid Mountain Array,valid-mountain-array,Easy,Array
+2026-04-19,Rising Temperature,rising-temperature,Easy,Database
+2026-04-17,Plus One,plus-one,Easy,Array; Math
+2026-04-17,Largest Rectangle in Histogram,largest-rectangle-in-histogram,Hard,Array; Stack; Monotonic Stack; Range Minimum/Maximum Query
