@@ -5,18 +5,18 @@ My LeetCode progress, updated every day by GitHub Actions. I solve algorithm pro
 [LeetCode profile](https://leetcode.com/u/sujitharao93/) · [Problem log](leetcode/problems.md) · [Weekly progress](leetcode/reports/README.md) · [![Daily update status](https://github.com/sujitha-rao/My-Leetcode-Tracker/actions/workflows/leetcode-tracker.yml/badge.svg)](https://github.com/sujitha-rao/My-Leetcode-Tracker/actions/workflows/leetcode-tracker.yml)
 
 <!-- stats:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="leetcode/charts/solved-dark.svg"><img src="leetcode/charts/solved-light.svg" width="410" alt="110 problems solved: 65 easy, 36 medium, 9 hard"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="leetcode/charts/solved-dark.svg"><img src="leetcode/charts/solved-light.svg" width="410" alt="112 problems solved: 65 easy, 37 medium, 10 hard"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="leetcode/charts/progress-dark.svg"><img src="leetcode/charts/progress-light.svg" width="410" alt="Line chart of problems solved over time"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="leetcode/charts/activity-dark.svg"><img src="leetcode/charts/activity-light.svg" width="410" alt="Calendar of active days in the last 12 months"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="leetcode/charts/topics-dark.svg"><img src="leetcode/charts/topics-light.svg" width="410" alt="Top topics: Array 43, Database 21, String 20, Hash Table 15, Sorting 10, Stack 9"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="leetcode/charts/topics-dark.svg"><img src="leetcode/charts/topics-light.svg" width="410" alt="Top topics: Array 43, Database 23, String 20, Hash Table 15, Sorting 10, Stack 9"></picture>
 
 | Stat | Now |
 |---|---|
-| **Languages** | Java 74 · MySQL 21 · Pandas 15 |
+| **Languages** | Java 74 · MySQL 23 · Pandas 15 |
 | **Current streak** | 2 days |
 | **Longest streak** | 13 days |
 | **Active in the last 30 days** | 7 days |
-| **LeetCode rank** | 1,688,946 |
+| **LeetCode rank** | 1,586,548 |
 | **Badges** | 50 Days Badge 2026 · Introduction to Pandas |
 
 ## Recently solved
@@ -24,17 +24,17 @@ My LeetCode progress, updated every day by GitHub Actions. I solve algorithm pro
 | Solved | Problem | Difficulty | Topics |
 |---|---|---|---|
 | Dec&nbsp;28,&nbsp;2026 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | Database |
+| Dec&nbsp;28,&nbsp;2026 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Tree Node](https://leetcode.com/problems/tree-node/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | Database |
+| Dec&nbsp;28,&nbsp;2026 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Movie Rating](https://leetcode.com/problems/movie-rating/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | Easy | Database |
-| Dec&nbsp;27,&nbsp;2026 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find, Graph Theory |
-| Dec&nbsp;27,&nbsp;2026 | [Minimum Number of Vertices to Reach All Nodes](https://leetcode.com/problems/minimum-number-of-vertices-to-reach-all-nodes/) | Medium | Graph Theory, Directed Acyclic Graph |
 
 [See the full problem log](leetcode/problems.md)
 
-<sub>Last updated December 28, 2026</sub>
+<sub>Last updated December 29, 2026</sub>
 <!-- stats:end -->
 
 ## How it works

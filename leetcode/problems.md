@@ -1,12 +1,14 @@
 # Problem log
 
-74 of 110 solved problems, newest first. LeetCode only shares the 20 most recent, so some older ones are missing.
+76 of 112 solved problems, newest first. LeetCode only shares the 20 most recent, so some older ones are missing.
 
 | Solved | Problem | Difficulty | Topics |
 |---|---|---|---|
 | Dec&nbsp;28,&nbsp;2026 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | Database |
+| Dec&nbsp;28,&nbsp;2026 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Tree Node](https://leetcode.com/problems/tree-node/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | Database |
+| Dec&nbsp;28,&nbsp;2026 | [Rank Scores](https://leetcode.com/problems/rank-scores/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Movie Rating](https://leetcode.com/problems/movie-rating/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | Easy | Database |
