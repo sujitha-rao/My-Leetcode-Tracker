@@ -1,9 +1,14 @@
 # Problem log
 
-76 of 112 solved problems, newest first. LeetCode only shares the 20 most recent, so some older ones are missing.
+81 of 117 solved problems, newest first. LeetCode only shares the 20 most recent, so some older ones are missing.
 
 | Solved | Problem | Difficulty | Topics |
 |---|---|---|---|
+| Dec&nbsp;29,&nbsp;2026 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | Database |
+| Dec&nbsp;29,&nbsp;2026 | [Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | Database |
+| Dec&nbsp;29,&nbsp;2026 | [Human Traffic of Stadium](https://leetcode.com/problems/human-traffic-of-stadium/) | Hard | Database |
+| Dec&nbsp;29,&nbsp;2026 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | Medium | Database |
+| Dec&nbsp;29,&nbsp;2026 | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | Medium | Database |
 | Dec&nbsp;28,&nbsp;2026 | [User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | Hard | Database |
 | Dec&nbsp;28,&nbsp;2026 | [Tree Node](https://leetcode.com/problems/tree-node/) | Medium | Database |

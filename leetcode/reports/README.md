@@ -4,7 +4,7 @@ Counted from each day's snapshot, so a problem solved late on a Sunday can land 
 
 | Week | Dates | Solved | Easy | Medium | Hard | Active days | Total |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 2026-W53 | Dec 28 – Jan 03 | 12 | 3 | 6 | 3 | 1 | 112 |
+| 2026-W53 | Dec 28 – Jan 03 | 17 | 3 | 10 | 4 | 2 | 117 |
 | [2026-W52](week-2026-W52.md) | Dec 21 – Dec 27 | 0 | 0 | 0 | 0 | 1 | 100 |
 | [2026-W51](week-2026-W51.md) | Dec 14 – Dec 20 | 2 | 1 | 1 | 0 | 0 | 100 |
 | [2026-W50](week-2026-W50.md) | Dec 07 – Dec 13 | 26 | 21 | 5 | 0 | 3 | 98 |
