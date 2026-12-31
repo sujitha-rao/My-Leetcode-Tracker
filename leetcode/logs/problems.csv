@@ -1,4 +1,8 @@
 date,title,slug,difficulty,topics
+2026-12-30,Maximum Path Quality of a Graph,maximum-path-quality-of-a-graph,Hard,Array; Backtracking; Graph Theory
+2026-12-30,Find if Path Exists in Graph,find-if-path-exists-in-graph,Easy,Depth-First Search; Breadth-First Search; Union-Find; Graph Theory
+2026-12-30,All Paths From Source to Target,all-paths-from-source-to-target,Medium,Backtracking; Depth-First Search; Breadth-First Search; Graph Theory; Directed Acyclic Graph
+2026-12-30,Add Edges to Make Degrees of All Nodes Even,add-edges-to-make-degrees-of-all-nodes-even,Hard,Hash Table; Graph Theory
 2026-12-29,Product Sales Analysis III,product-sales-analysis-iii,Medium,Database
 2026-12-29,Investments in 2016,investments-in-2016,Medium,Database
 2026-12-29,Human Traffic of Stadium,human-traffic-of-stadium,Hard,Database

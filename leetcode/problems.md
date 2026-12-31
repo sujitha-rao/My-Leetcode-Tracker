@@ -1,9 +1,13 @@
 # Problem log
 
-81 of 117 solved problems, newest first. LeetCode only shares the 20 most recent, so some older ones are missing.
+85 of 121 solved problems, newest first. LeetCode only shares the 20 most recent, so some older ones are missing.
 
 | Solved | Problem | Difficulty | Topics |
 |---|---|---|---|
+| Dec&nbsp;30,&nbsp;2026 | [Maximum Path Quality of a Graph](https://leetcode.com/problems/maximum-path-quality-of-a-graph/) | Hard | Array, Backtracking, Graph Theory |
+| Dec&nbsp;30,&nbsp;2026 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
+| Dec&nbsp;30,&nbsp;2026 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Backtracking, Depth-First Search, Breadth-First Search, Graph Theory, Directed Acyclic Graph |
+| Dec&nbsp;30,&nbsp;2026 | [Add Edges to Make Degrees of All Nodes Even](https://leetcode.com/problems/add-edges-to-make-degrees-of-all-nodes-even/) | Hard | Hash Table, Graph Theory |
 | Dec&nbsp;29,&nbsp;2026 | [Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | Database |
 | Dec&nbsp;29,&nbsp;2026 | [Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | Database |
 | Dec&nbsp;29,&nbsp;2026 | [Human Traffic of Stadium](https://leetcode.com/problems/human-traffic-of-stadium/) | Hard | Database |
