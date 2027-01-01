@@ -13,10 +13,10 @@ My LeetCode progress, updated every day by GitHub Actions. I solve algorithm pro
 | Stat | Now |
 |---|---|
 | **Languages** | Java 78 · MySQL 28 · Pandas 15 |
-| **Current streak** | 4 days |
+| **Current streak** | 0 days |
 | **Longest streak** | 13 days |
 | **Active in the last 30 days** | 9 days |
-| **LeetCode rank** | 1,485,041 |
+| **LeetCode rank** | 1,485,534 |
 | **Badges** | 50 Days Badge 2026 · Data Navigator Badge · Introduction to Pandas |
 
 ## Recently solved
@@ -34,7 +34,7 @@ My LeetCode progress, updated every day by GitHub Actions. I solve algorithm pro
 
 [See the full problem log](leetcode/problems.md)
 
-<sub>Last updated December 31, 2026</sub>
+<sub>Last updated January 01, 2027</sub>
 <!-- stats:end -->
 
 ## How it works
