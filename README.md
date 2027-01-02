@@ -16,7 +16,7 @@ My LeetCode progress, updated every day by GitHub Actions. I solve algorithm pro
 | **Current streak** | 0 days |
 | **Longest streak** | 13 days |
 | **Active in the last 30 days** | 9 days |
-| **LeetCode rank** | 1,485,534 |
+| **LeetCode rank** | 1,486,179 |
 | **Badges** | 50 Days Badge 2026 · Data Navigator Badge · Introduction to Pandas |
 
 ## Recently solved
@@ -34,7 +34,7 @@ My LeetCode progress, updated every day by GitHub Actions. I solve algorithm pro
 
 [See the full problem log](leetcode/problems.md)
 
-<sub>Last updated January 01, 2027</sub>
+<sub>Last updated January 02, 2027</sub>
 <!-- stats:end -->
 
 ## How it works
